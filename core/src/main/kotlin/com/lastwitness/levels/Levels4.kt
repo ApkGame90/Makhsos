@@ -8,7 +8,7 @@ object Levels4 {
     private data class Mission(
         val id: Int, val title: String, val place: String, val time: String,
         val theme: Theme, val weather: Weather, val intro: String, val outro: String,
-        val first: String, val firstText: String, val firstEvidence: String,
+        val firstKey: String, val first: String, val firstText: String, val firstEvidence: String,
         val second: String, val secondText: String, val secondEvidence: String
     )
 
