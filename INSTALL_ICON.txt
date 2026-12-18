@@ -1,0 +1,10 @@
+آیکون جدید آخرین شاهد ۲
+
+فایل PNG را در مسیر زیر پروژه قرار بده:
+app/src/main/res/drawable-nodpi/ic_launcher.png
+
+فایل قدیمی زیر را حذف کن:
+app/src/main/res/drawable/ic_launcher.xml
+
+AndroidManifest.xml فعلی از قبل android:icon="@drawable/ic_launcher" دارد؛ نیازی به تغییر آن نیست.
+سپس git add/commit/push کن تا GitHub Actions APK را با آیکون جدید بسازد.
