@@ -16,9 +16,9 @@ import kotlin.test.assertTrue
 
 class CampaignTest {
     @Test fun hasExactlyFifteenLevels() {
-        assertEquals(15, Campaign.count)
-        assertEquals((1..15).toList(), Campaign.levels.map { it.id })
-        assertEquals(15, Campaign.levels.map { it.title }.toSet().size, "level titles must be unique")
+        assertEquals(30, Campaign.count)
+        assertEquals((1..30).toList(), Campaign.levels.map { it.id })
+        assertEquals(30, Campaign.levels.map { it.title }.toSet().size, "level titles must be unique")
     }
 
     @Test fun referencesAreValid() {
@@ -100,7 +100,7 @@ class CampaignTest {
             for (o in level.objectives) assertTrue(st.has(o.flag), "level ${level.id}: objective '${o.flag}' unreachable")
             st.completeLevel(level.id, Campaign.count)
         }
-        assertEquals(15, st.completed.size)
+        assertEquals(30, st.completed.size)
         assertTrue(st.hasEvidence("e_tape_full"))
         assertTrue(EvidenceDb.theories.all { st.has(it.flag) }, "all theories reachable")
     }

@@ -8,11 +8,11 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.lastwitness.sequel"
+        applicationId = "com.lastwitness.game"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
-        versionName = "2.0.0"
+        versionName = "1.0.0"
     }
 
     signingConfigs {
