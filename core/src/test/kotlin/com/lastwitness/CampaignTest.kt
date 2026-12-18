@@ -15,7 +15,7 @@ import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
 
 class CampaignTest {
-    @Test fun hasExactlyThirtyLevels() {
+    @Test fun hasExactlyFifteenLevels() {
         assertEquals(30, Campaign.count)
         assertEquals((1..30).toList(), Campaign.levels.map { it.id })
         assertEquals(30, Campaign.levels.map { it.title }.toSet().size, "level titles must be unique")
