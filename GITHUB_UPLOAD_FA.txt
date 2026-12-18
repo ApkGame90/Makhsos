@@ -1,0 +1,14 @@
+ساخت APK نسخه دوم (Termux)
+
+1) فایل ZIP را استخراج کنید و پوشه TheLastWitness2 را باز کنید.
+2) برای ساخت نسخه دوم در همان مخزن، یک branch جدا بسازید:
+   git checkout -b last-witness-2
+3) محتویات پوشه پروژه دوم را جایگزین فایل‌های پروژه فعلی در پوشه کاری کنید (به پوشه .git دست نزنید).
+4) سپس اجرا کنید:
+   git add .
+   git commit -m "Build standalone The Last Witness 2"
+   git push -u origin last-witness-2
+5) در GitHub بخش Actions، اجرای workflow با نام Build THE LAST WITNESS 2 APK را باز کنید.
+6) پس از سبز شدن build، از بخش Artifacts فایل The_Last_Witness_2 را دانلود کنید.
+
+هشدار: این branch را به main ادغام نکنید تا نسخه اول تغییر نکند.

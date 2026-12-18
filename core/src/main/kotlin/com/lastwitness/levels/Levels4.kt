@@ -8,7 +8,7 @@ object Levels4 {
     private data class Mission(
         val id: Int, val title: String, val place: String, val time: String,
         val theme: Theme, val weather: Weather, val intro: String, val outro: String,
-        val firstKey: String, val first: String, val firstText: String, val firstEvidence: String,
+        val first: String, val firstText: String, val firstEvidence: String,
         val second: String, val secondText: String, val secondEvidence: String
     )
 
@@ -94,9 +94,9 @@ object Levels4 {
         val a = "ch2_${m.id}_a"
         val b = "ch2_${m.id}_b"
         return LevelDef(
-            id=m.id, title=m.title, place=m.place, time=m.time, theme=m.theme, weather=m.weather,
+            id=m.id - 15, title=m.title, place=m.place, time=m.time, theme=m.theme, weather=m.weather,
             width=1040, spawnX=60, exitX=990, exitLabel=if (m.id == 30) "پایان بازی" else "ادامه پرونده",
-            intro=listOf(m.intro), outro=listOf(m.outro),
+            intro=if (m.id == 16) listOf("خلاصهٔ فصل اول: آرش نادری پس از پیدا کردن نوار کامل و نجات نسرین، به حقیقت آتش‌سوزی سال ۱۳۷۹ نزدیک شد. سند جعلی ۷۹/۱۲۴، مرگ اکبر شریفی و پنهان‌کاری دربارهٔ پدرش ناصر نادری به هم وصل شدند؛ اما هویت فردی که همه‌چیز را هدایت می‌کرد هنوز ناشناخته بود. اکنون آرش پرونده را از همین‌جا ادامه می‌دهد.", m.intro) else listOf(m.intro), outro=listOf(m.outro),
             objectives=listOf(Objective(a, "بررسی کن: ${m.first}"), Objective(b, "پیدا کن: ${m.second}")),
             props=listOf(PropDef("door",180,1),PropDef("desk",420,1),PropDef("cabinet",700,1),PropDef("ceilamp",520,0),PropDef("boxes",850,0)),
             hotspots=listOf(

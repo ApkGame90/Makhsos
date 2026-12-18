@@ -81,9 +81,9 @@ class TitleScreen : Screen() {
         val w = g.width
         val glow = 0.7f + 0.3f * sin(eng.time * 1.4f)
         g.glow(w - 210f, 100f, 200f, Col.withAf(0xD9A441, 0.14f * glow))
-        Ui.title(g, "آخرین شاهد", w - 56f, 128f, 66f, Align.RIGHT)
-        g.text("THE LAST WITNESS", w - 58f, 156f, 20f, UiCol.TEXT, Align.RIGHT, true)
-        g.text("فصل اول: پرونده خاموش", w - 58f, 182f, 16f, UiCol.DIM, Align.RIGHT)
+        Ui.title(g, "آخرین شاهد ۲", w - 56f, 128f, 66f, Align.RIGHT)
+        g.text("THE LAST WITNESS 2", w - 58f, 156f, 20f, UiCol.TEXT, Align.RIGHT, true)
+        g.text("فصل پایانی: آخرین امضا", w - 58f, 182f, 16f, UiCol.DIM, Align.RIGHT)
         g.text("نسخهٔ ۱٫۰ • ${eng.platform.platformName}", 20f, g.height - 52f, 13f, UiCol.DIM)
         if (confirm) {
             g.rect(0f, 0f, w, g.height, Col.withA(0x000000, 170))
@@ -131,7 +131,7 @@ class LevelSelectScreen(private val fromTitle: Boolean) : Screen() {
     override fun render(g: Gfx) {
         g.vgrad(0f, 0f, g.width, g.height, Col.hex(0x0E1219), Col.hex(0x06070B))
         Ui.title(g, "انتخاب مرحله", g.width / 2, 74f, 36f)
-        g.text("فصل اول: پرونده خاموش — ${fa(st.completed.size)} از ${fa(Campaign.count)} مرحله تکمیل شده", g.width / 2, 98f, 15f, UiCol.DIM, Align.CENTER)
+        g.text("فصل پایانی — ${fa(st.completed.size)} از ${fa(Campaign.count)} مرحله تکمیل شده", g.width / 2, 98f, 15f, UiCol.DIM, Align.CENTER)
         for ((b, n, title) in cards) {
             val unlocked = b.enabled
             val done = n in st.completed
