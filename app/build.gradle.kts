@@ -18,9 +18,9 @@ android {
     signingConfigs {
         create("release") {
             storeFile = file("../keystore/lastwitness.jks")
-            storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
+            storePassword = "lastwitness"
             keyAlias = "lastwitness"
-            keyPassword = System.getenv("KEY_PASSWORD") ?: ""
+            keyPassword = "lastwitness"
         }
     }
 
