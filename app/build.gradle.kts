@@ -16,20 +16,20 @@ android {
     }
 
     signingConfigs {
-        create("release") {
-            storeFile = file("../keystore/lastwitness.jks")
-            storePassword = "lastwitness"
-            keyAlias = "lastwitness"
-            keyPassword = "lastwitness"
-        }
+    create("release") {
+        storeFile = file("keystore/lastwitness-release.jks")
+        storePassword = System.getenv("KEYSTORE_PASSWORD")
+        keyAlias = System.getenv("KEY_ALIAS")
+        keyPassword = System.getenv("KEY_PASSWORD")
     }
+}
 
-    buildTypes {
-        release {
-            isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("release")
-        }
+buildTypes {
+    release {
+        isMinifyEnabled = false
+        signingConfig = signingConfigs.getByName("release")
     }
+}
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
